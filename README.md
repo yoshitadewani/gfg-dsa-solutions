@@ -1,40 +1,53 @@
-# GeeksforGeeks | Coding Journey
+<div align="center">
 
-Welcome to my coding practice repository!
+<img src="https://images.weserv.nl/?url=github.com/PushMyCode-HQ.png&w=140&h=140&mask=corners&mrad=28" width="70" height="70" alt="PushMyCode Logo" />
 
-This repository is a collection of problems I solve on [GeeksforGeeks](https://www.geeksforgeeks.org/) as part of my journey towards becoming a better problem solver.
+# Coding Solutions
 
-## 🎯 What I'm Working On
+![Total Solved](https://img.shields.io/badge/Total_Solved-1-blue?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
+![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--24-green?style=for-the-badge)
 
-- Strengthening programming fundamentals.
-- Practicing Data Structures and Algorithms.
-- Improving logical thinking and problem-solving skills.
-- Exploring different approaches to coding problems.
-- Building consistency through regular practice.
+> 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
 
-## 📚 Topics
-
-- Programming Fundamentals
-- Basic Mathematics
-- Arrays
-- Strings
-- Searching & Sorting
-- Hashing
-- Recursion
-- Linked Lists
-- Stacks & Queues
-- Trees & Graphs
-- Dynamic Programming
-- And much more...
-
-## 📈 Progress
-
-My solutions are automatically synced from GeeksforGeeks to this repository.
-
-Every commit represents another step in my learning journey.
-
-
+</div>
 
 ---
 
-*Learning by solving. Growing one problem at a time.* 🌱
+## 📊 Stats
+
+| Difficulty | Solved |
+|:---:|:---:|
+| 🟢 Easy | **1** |
+| 🟡 Medium | **0** |
+| 🔴 Hard | **0** |
+| **Total** | **1** |
+
+## 🛠️ Languages
+
+| Language | Solutions |
+|:---:|:---:|
+| C++ | **1** |
+
+## 📂 Repository Structure
+
+```
+📦 coding-solutions/
+├── leetcode/
+│   ├── easy/
+│   ├── medium/
+│   └── hard/
+├── hackerrank/
+├── codechef/
+├── codeforces/
+├── codingninjas/
+└── gfg/
+```
+
+---
+
+<div align="center">
+
+*Last updated: 2026-12-24* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
+
+</div>
