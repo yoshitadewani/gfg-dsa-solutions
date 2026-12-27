@@ -25,9 +25,9 @@ Explanation: 0 and 3 are two most frequent elements of this array. 3 is the maxi
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0.19 s  
+**Runtime:** 0.21 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-27T17:47:07.502Z  
+**Submitted:** 2026-12-27T17:55:27.384Z  
 
 ```cpp
 class Solution {
